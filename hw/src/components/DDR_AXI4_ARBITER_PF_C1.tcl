@@ -1,0 +1,13 @@
+# Exporting Component Description of DDR_AXI4_ARBITER_PF_C1 to TCL
+# Family: PolarFireSoC
+# Part Number: MPFS250TS-1FCG1152I
+# Create and Configure the core component DDR_AXI4_ARBITER_PF_C1
+create_and_configure_core -core_vlnv Microchip:SolutionCore:DDR_AXI4_ARBITER_PF:$DDR_AXI4_ARBITER_PFver -component_name {DDR_AXI4_ARBITER_PF_C1} -params {\
+"AXI4_SELECTION:2"  \
+"AXI_ADDR_WIDTH:32"  \
+"AXI_DATA_WIDTH:512"  \
+"AXI_ID_WIDTH:4"  \
+"FORMAT:0"  \
+"NO_OF_READ_CHANNELS:2"  \
+"NO_OF_WRITE_CHANNELS:2"   }
+# Exporting Component Description of DDR_AXI4_ARBITER_PF_C1 to TCL done
